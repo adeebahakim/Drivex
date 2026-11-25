@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    color: #555f57;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+.top {
+    background-color: #17251b;
+    color: white;
+    padding: 12px 7%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.top p {
+    font-size: 14px;
+}
+
+.top a {
+    color: white;
+}
+
+.top a:hover {
+    color: #2563EB;
+}
+
+nav {
+    background-color: white;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav h3 {
+    margin-right: auto;
+    font-size: 28px;
+    color: #17251b;
+}
+
+nav h3 span {
+    color: #2563EB;
+}
+
+nav a {
+    color: #17251b;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #2563EB;
+}
+
+nav button {
+    background-color: #2563EB;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 5px;
+}
+
+nav button a {
+    color: white;
+}
+
+nav button a:hover {
+    color: black;
+}
+
+.hero {
+    background-color: #F4F7FA;
+    color: rgb(32, 32, 32);
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #007bff;
+}
+
+.hero p {
+    color: black;
+    font-size: 18px;
+}
+
+.about-info {
+    padding: 70px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 45px;
+    background-color: white;
+}
+
+.about-description {
+    width: 50%;
+}
+
+.about-description div {
+    color: #117516;
+    margin-bottom: 15px;
+}
+
+.about-description h1 {
+    color: #17251b;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about-description p {
+    line-height: 1.9;
+}
+
+.about-mission {
+    width: 50%;
+}
+
+.sub-boxes {
+    background-color: #f5f9f5;
+    padding: 25px;
+    margin-bottom: 20px;
+    border: 1px solid #e2e9e2;
+    border-left: 5px solid #03376f;
+    border-radius: 10px;
+}
+
+.sub-boxes div {
+    color: #17251b;
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.sub-boxes p {
+    font-size: 15px;
+}
+
+.benefits-list {
+    background-color: #f5f9f5;
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.benefits-list h1 {
+    color: #17251b;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.benefits-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    text-align: left;
+}
+
+.benefits {
+    background-color: white;
+    width: 30%;
+    padding: 28px 24px;
+    border: 1px solid #e2e9e2;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+
+.benefits:hover {
+    border-color:  #03376f;
+    transform: translateY(-5px);
+}
+
+.benefits h2 {
+    color: #17251b;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.benefits p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.contact-section {
+    padding: 70px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background-color: white;
+}
+
+.contact-info {
+    width: 50%;
+}
+
+.contact-info h1 {
+    color: #17251b;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    margin-bottom: 12px;
+}
+
+.contact-info a {
+    color: #052b68;
+    overflow-wrap: anywhere;
+}
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+.contact-info button {
+    background-color: #03254a;
+    color: white;
+    padding: 13px 20px;
+    margin: 15px 8px 0 0;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contact-info button:hover {
+    background-color: #04366d;
+    transform: translateY(-3px);
+}
+
+.contact-message {
+    width: 50%;
+    background-color: #f5f9f5;
+    padding: 35px;
+    border: 1px solid #e2e9e2;
+    border-top: 4px solid  #03376f;
+    border-radius: 10px;
+}
+
+.contact-message b {
+    color: #17251b;
+    font-size: 19px;
+}
+
+footer {
+    background-color: #142019;
+    color: #d0d9d1;
+    padding: 45px 7% 25px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+footer ul {
+    width: 28%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+footer ul h3 {
+    color: white;
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+footer ul li {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+footer ul a {
+    color: #d0d9d1;
+}
+
+footer ul a:hover {
+    color: #007bff;
+}
+footer p {
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid #344238;
+    padding-top: 20px;
+    margin: 0;
+    color: #b6c2b8;
+    font-size: 13px;
+}
+
+    </style>
+
+</head>
+<body>
+    <div class="top">
+        <p id="top_location">📍Basti Malook, Multan, Pakistan</p>
+        <p><i class="fa-regular fa-envelope"></i>&nbsp;&nbsp;<a href="mailto:drivex2gmail.com">DriveX@gmail.com</a></p>
+    </div>
+      <nav>
+        <h3>Drive<span>X</span></h3>
+        <a href="index.html">Home</a>
+        <a href="carlist.html">Our Car</a>
+        <a href="booking.html">Book a Car</a>
+        <a href="about.html">About US</a>
+        <a href="contact.html">Contact US</a>
+        <button><a href="login.html">Login</a></button>
+    </nav>    
+    <main>
+        <section class="hero">
+            <h1>About Drive<span>X</span></h1>
+            <p>Learn more about our car rental company and our mission</p>
+        </section>
+       
+        <section class="about-info">
+            <div class="about-description">
+                <div>Since 2026</div>
+                <h1>From one idea in Basti Malook</h1>
+                <p>Welcome to DriveX, your number one source for self-drive car rentals across Pakistan.
+                     We're dedicated to providing you the very best of rental vehicles, with an emphasis on affordability, 
+                     reliability and convenience.
+                     <br><br>
+
+Founded in 2020 by Saad Asif Awan, DriveX has come a long way from its beginnings in Basti Malook. 
+Saad's passion for empowering people to travel on their own terms drove him to start a modern,
+ user-friendly self-drive car rental service. Today we serve customers in major cities including Bahawalpur, Multan and beyond.</p>
+            </div>
+
+            <div class="about-mission">
+                <div class="sub-boxes">
+                    <div>Our mission</div>
+                    <p>To empower every traveler in Pakistan with high-quality, affordable and
+                         flexible self-drive car rental solutions.</p>
+                </div>
+                <div class="sub-boxes">
+                    <div>Our vision</div>
+                    <p>To become the leading self-drive car rental 
+                        platform in South Asia, known for innovation, customer satisfaction and operational excellence.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="benefits-list">
+            <h1>Benefits of using Drive<span style="color: #007bff;">X</span></h1>
+            <div class="benefits-container">
+            <div class="benefits">
+                <h2>Best services</h2>
+                <p>We send neat and clean cars to our valued clients' door step - customer satisfaction is our first priority</p>
+            </div>
+            <div class="benefits">
+                <h2>Secure booking</h2>
+                <p>Hire your desired vehicle by call or online enquiry with security annd realiable service guaranteed.</p>
+            </div>
+            <div class="benefits">
+                <h2>Safety first</h2>
+                <p>Well-maintained cars and a verified handover process, so every trip starts safely.</p>
+            </div>
+            <div class="benefits">
+                <h2>No hidden charges</h2>
+                <p>A wide range of cars in the fleet with no extra charges - the per-day rate is shown up front.</p>
+            </div>
+            <div class="benefits">
+                <h2>Low rates</h2>
+                <p>tThe best affordable rates on local cars, SUVs and premium cars, for daily, weekly and monthly rentals.</p>
+            </div>
+            <div class="benefits">
+                <h2>Weddind cars</h2>
+                <p>A variety of wedding cars is availablein the fleet list, includinng 2-seater cars.</p>
+            </div>
+            </div>
+        </section>
+
+
+        <section class="contact-section">
+            <div  class="contact-info">
+                <h1>We'd love to hear from you</h1>
+                <p>Have questions or feedback? Reach us any way you like.</p>
+                <br>
+<a href="mailto:driveX@gmail.com">Email: info@DriveX.com</a>
+<br>
+<a href="https:wa.me/+923047297437">Phone: +923001331365</a><br>
+<p>Address: near HBL Bank, Basti Malook, Pakistan</p>
+<a href=""><button>Send an enquiery</button></a>
+<a href=""><button>See available cars</button></a>
+
+            </div>
+            <div class="contact-message">
+                <p ><b>Saad Asif</b></p>
+                <p>Thank you for choosing DriveX. We hope your experience is beyond perfect.</p>
+            </div>
+        </section>
+      
+    </main>
+    <footer>
+        <ul >
+            <li><h3>Quick Links</h3></li>
+            <li><a href="carlist.html">Our Cars</a></li>
+            <li><a href="booking.html">Book a Car</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+        <ul>
+            <li><h3>Contact</h3></li>
+            <li><i class="fa-solid fa-location-dot">&nbsp;&nbsp;</i>Basti Malook,Multan</li>
+            <li><i class="fa-regular fa-envelope"></i>&nbsp;&nbsp;<a href="mailto:drivex2gmail.com">DriveX@gmail.com</a></li>
+        </ul>
+        <ul >
+        <li><a href="#">Privacy Policy </a></li>
+        <li><a href="#">Term & Condition</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+       </ul> 
+        <p >&copy;2026 DriveX Car Rental. </p>
+    </footer>
+</body>
+</html>

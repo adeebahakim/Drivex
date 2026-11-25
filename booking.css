@@ -1,0 +1,254 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    color: #555f57;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+}
+.top {
+    background-color: #17251b;
+    color: white;
+    padding: 12px 7%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.top p {
+    font-size: 14px;
+}
+
+.top a {
+    color: white;
+}
+
+.top a:hover {
+    color: #2563EB;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: white;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+nav h3 {
+    margin-right: auto;
+    font-size: 28px;
+    color: #17251b;
+}
+
+nav h3 span {
+    color:#2563EB;
+}
+
+nav a {
+    color: #17251b;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #2563EB;
+}
+
+nav button {
+    background-color: #2563EB;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 5px;
+}
+
+nav button a {
+    color: white;
+}
+nav button a:hover{
+    color:black;
+  
+
+}
+.hero {
+    background:	#F4F7FA;
+    color: rgb(32, 32, 32);
+    min-height: 250px;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    color: #2563EB;
+    font-size: 42px;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.hero p {
+    font-size: 17px;
+    color:black;
+}
+#getin_touch {
+    display: flex;
+    align-items: stretch;
+    gap: 30px;
+    padding: 65px 8%;
+    background-color: #f5f9f5;
+}
+
+.contact-info {
+    width: 42%;
+    height:500px;
+    background: linear-gradient(145deg, #17251b, #2563EB);
+    color: white;
+    padding: 35px 28px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+.contact-info h1 {
+    color: white;
+    font-size: 27px;
+    margin-bottom: 28px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #2563EB;
+}
+
+.contact-info p {
+    font-size: 15px;
+    color: #e0e9e1;
+    margin-bottom: 24px;
+    overflow-wrap: anywhere;
+}
+
+.contact-info p span {
+    color:#2563EB;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.book-car {
+    width: 58%;
+    background-color: white;
+    padding: 35px;
+    border: 1px solid #e2e9e2;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+.book-car h1 {
+    color: #17251b;
+    font-size: 29px;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #e2e9e2;
+}
+
+.book-car label {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #17251b;
+    margin-bottom: 6px;
+}
+
+.book-car input,
+.book-car select,
+.book-car textarea {
+    width: 100%;
+    padding: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #17251b;
+    background-color: #fcfefc;
+    border: 1px solid #d8e2d9;
+    border-radius: 6px;
+    outline: none;
+}
+
+.book-car input:focus,
+.book-car select:focus,
+.book-car textarea:focus {
+    border-color:  #007bff;
+}
+
+.book-car input[type="date"] {
+    cursor: pointer;
+}
+
+.book-car textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+footer {
+    background-color: #142019;
+    color: #d0d9d1;
+    padding: 40px 7% 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+footer ul {
+    width: 28% !important;
+    margin: 0 !important;
+    padding: 0;
+    list-style: none;
+}
+
+footer ul h3 {
+    color: white;
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+footer ul li {
+    font-size: 14px;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+footer ul a {
+    color: #d0d9d1;
+}
+
+footer ul a:hover {
+    color:  #007bff;
+}
+
+footer ul li i {
+    color: #007bff;
+}
+
+footer > p {
+    width: 100%;
+    margin: 0 !important;
+    padding-top: 20px;
+    border-top: 1px solid #344238;
+    text-align: center;
+    color: #b6c2b8;
+    font-size: 13px;
+}

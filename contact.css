@@ -1,0 +1,248 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    color: #555f57;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+.top {
+    background-color: #17251b;
+    color: white;
+    padding: 12px 7%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.top p {
+    font-size: 14px;
+}
+
+.top a {
+    color: white;
+}
+
+.top a:hover {
+    color: #2563EB;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: white;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+nav h3 {
+    margin-right: auto;
+    font-size: 28px;
+    color: #17251b;
+}
+
+nav h3 span {
+    color:#2563EB;
+}
+
+nav a {
+    color: #17251b;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #2563EB;
+    
+}
+
+nav button {
+    background-color: #2563EB;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 5px;
+}
+
+nav button a {
+    color: white;
+}
+nav button a:hover{
+    color:black;
+
+}
+.hero {
+    min-height: 300px;
+    padding: 75px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color:#F4F7FA;
+}
+
+.hero h1 {
+    font-size: 45px;
+    color:black ;
+    margin-bottom: 18px;
+    line-height: 1.3;
+}
+
+.hero h1 span {
+    color: #2563EB !important;
+}
+
+.hero p {
+    font-size: 17px;
+    color: black;
+    max-width: 650px;
+}
+
+.visit-us {
+    padding: 80px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 28px;
+    background-color: #f5f9f5;
+}
+
+#head-office {
+    width: 40%;
+    background-color: white;
+    border: 1px solid #e2e9e2;
+    border-radius: 12px;
+    padding: 35px 28px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+#head-office h2 {
+    font-size: 30px;
+    color: #17251b;
+    margin-bottom: 22px;
+    line-height: 1.4;
+}
+
+#head-office p:first-of-type {
+    color: #17251b;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+#head-office p:first-of-type span {
+    color: #2563EB !important;
+}
+
+#head-office p:nth-of-type(2) {
+    font-size: 15px;
+    color: #555f57;
+    margin-bottom: 25px;
+}
+
+#head-office button {
+    width: 100%;
+    padding: 13px 15px;
+    border-radius: 7px;
+    border: 1px solid #189c1c;
+    background-color:#2563EB;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 13px;
+}
+
+#head-office button:hover {
+    background-color:#052b7c;
+    border-color: #117516;
+}
+
+#head-office button:nth-of-type(2) {
+    background-color: #f5f5f5 !important;
+    color: #17251b;
+    border: 1px solid #cccccc !important;
+}
+
+#head-office button:nth-of-type(2):hover {
+    background-color: #e8f7e9 !important;
+    border-color: #189c1c !important;
+}
+
+.location {
+    width: 60%;
+    min-height: 400px;
+    overflow: hidden;
+    background-color: #e7eee7;
+    border-radius: 12px;
+    border: 1px solid #e2e9e2;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.location iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    border: 0;
+}
+
+footer {
+    background-color: #142019;
+    color: #d0d9d1;
+    padding: 45px 7% 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+footer ul {
+    width: 28%;
+    margin: 0 !important;
+    padding: 0;
+    list-style: none;
+}
+
+footer ul h3 {
+    color: white;
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+footer ul li {
+    font-size: 14px;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+footer ul a {
+    color: #d0d9d1;
+    transition: 0.3s ease;
+}
+
+footer > p {
+    width: 100%;
+    border-top: 1px solid #344238;
+    padding-top: 20px;
+    margin: 0 !important;
+    text-align: center !important;
+    color: #b6c2b8;
+    font-size: 13px;
+}

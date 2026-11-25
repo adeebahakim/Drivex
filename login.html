@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F4F7FA;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+form {
+    background-color: #FFFFFF;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.10);
+    border: 1px solid #e5eaf0;
+}
+
+header h1 {
+    color: #17251b;
+    font-size: 32px;
+    font-weight: 800;
+     text-align: center;
+    margin-bottom: 30px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 18px;
+    border: 1px solid #d5dce5;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    background-color: #ffffff;
+    transition: 0.3s;
+}
+input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+input::placeholder {
+    color: #888888;
+}
+
+#forgetpsw {
+    text-align: right;
+    color: #007bff;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 22px;
+    cursor: pointer;
+}
+
+#forgetpsw:hover {
+    color: #0355ac;
+    text-decoration: underline;
+}
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+main button:hover {
+    background-color: #0355ac;
+    transform: translateY(-2px);
+}
+
+p:first-of-type {
+    text-align: center;
+    color: #666666;
+    font-size: 14px;
+    margin: 25px 0 20px;
+}
+.loginwith {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 13px;
+    text-align: center;
+    border: 1px solid #d5dce5;
+    border-radius: 8px;
+    color: #333333;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.loginwith:hover {
+    background-color: #F4F7FA;
+    border-color: #007bff;
+    color: #007bff;
+}
+a{
+    text-decoration: none;
+}
+p:last-of-type {
+    text-align: center;
+    margin-top: 25px;
+    color: #555555;
+    font-size: 14px;
+}
+p span {
+    color: #007bff;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 5px;
+}
+p span:hover {
+    color: #0355ac;
+    text-decoration: underline;
+}
+    </style>
+</head>
+<body>
+    <form action="">
+      <header><h1>Login</h1></header>  
+      <main>
+        <input type="email" name="" id="" placeholder=" &#9993; Enter your email">
+        <input type="password" name="" id="" placeholder="&#128274; password">
+        <div id="forgetpsw">Forget password?</div>
+        <button>Login</button>
+        <p>or continue with</p>
+        <div class="loginwith"><i class="fa-brands fa-google"></i> Login with Google</div>
+        <div class="loginwith"><i class="fa-brands fa-facebook"></i> Login with Facebook</div>
+        <p>Not registered yet?<a href="signin.html"><span>Sign UP</span></a> </p>
+      </main>
+    </form>
+
+<script>
+    // Select form and input fields
+    var form = document.querySelector("form");
+    var email = document.querySelector('input[type="email"]');
+    var password = document.querySelector('input[type="password"]');
+
+    // Login form validation
+    form.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        // Get input values
+        var emailValue = email.value.trim();
+        var passwordValue = password.value.trim();
+
+        // Check empty email
+        if (emailValue === "") {
+            alert("Please enter your email!");
+            email.focus();
+            return;
+        }
+
+        // Check email format
+        if (!email.checkValidity()) {
+            alert("Please enter a valid email address!");
+            email.focus();
+            return;
+        }
+
+        // Check empty password
+        if (passwordValue === "") {
+            alert("Please enter your password!");
+            password.focus();
+            return;
+        }
+
+        // Check password length
+        if (passwordValue.length < 6) {
+            alert("Password must contain at least 6 characters!");
+            password.focus();
+            return;
+        }
+
+        // If all validations are successful
+        alert("Login form submitted successfully!");
+
+    });
+
+
+    // Forgot password functionality
+    document.getElementById("forgetpsw").addEventListener("click", function() {
+
+        var userEmail = prompt("Enter your email address:");
+
+        if (userEmail === null || userEmail.trim() === "") {
+            alert("Please enter your email address!");
+        }
+        else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(userEmail.trim())) {
+            alert("Please enter a valid email address!");
+        }
+        else {
+            alert("Password recovery request received!");
+        }
+
+    });
+</script>
+</body>
+</html>
+
+</body>
+</html>
