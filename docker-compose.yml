@@ -1,0 +1,9 @@
+# Manual run on Kali:  docker compose up -d --build
+services:
+  dommy-web:
+    build: .
+    image: dommy-web:latest
+    container_name: dommy-web
+    ports:
+      - "8080:80"
+    restart: unless-stopped

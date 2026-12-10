@@ -1,0 +1,8 @@
+.git
+.github
+.vscode
+Dockerfile
+docker-compose.yml
+.dockerignore
+DEPLOYMENT.md
+*.md

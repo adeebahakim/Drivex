@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
     <style>
 * {
     margin: 0;
@@ -34,7 +36,7 @@ header h1 {
     color: #17251b;
     font-size: 32px;
     font-weight: 800;
-     text-align: center;
+    text-align: center;
     margin-bottom: 30px;
 }
 
@@ -113,7 +115,7 @@ p:first-of-type {
     border-color: #007bff;
     color: #007bff;
 }
-a{
+a {
     text-decoration: none;
 }
 p:last-of-type {
@@ -134,89 +136,51 @@ p span:hover {
 }
     </style>
 </head>
+
 <body>
-    <form action="">
-      <header><h1>Login</h1></header>  
-      <main>
-        <input type="email" name="" id="" placeholder=" &#9993; Enter your email">
-        <input type="password" name="" id="" placeholder="&#128274; password">
-        <div id="forgetpsw">Forget password?</div>
-        <button>Login</button>
-        <p>or continue with</p>
-        <div class="loginwith"><i class="fa-brands fa-google"></i> Login with Google</div>
-        <div class="loginwith"><i class="fa-brands fa-facebook"></i> Login with Facebook</div>
-        <p>Not registered yet?<a href="signin.html"><span>Sign UP</span></a> </p>
-      </main>
+    <form id="loginForm">
+        <header>
+            <h1>Login</h1>
+        </header>
+
+        <main>
+            <input type="text" name="username" id="user" placeholder="&#9993; Enter your username" required>
+
+            <input type="password" name="password" id="password" placeholder="&#128274; Password" required>
+
+            <div id="forgetpsw">Forget password?</div>
+
+            <button type="button" onclick="login()">Login</button>
+
+            <p>or continue with</p>
+
+            <div class="loginwith">
+                <i class="fa-brands fa-google"></i> Login with Google
+            </div>
+
+            <div class="loginwith">
+                <i class="fa-brands fa-facebook"></i> Login with Facebook
+            </div>
+
+            <p>Not registered yet?<a href="signin.html"><span>Sign UP</span></a></p>
+        </main>
     </form>
 
-<script>
-    // Select form and input fields
-    var form = document.querySelector("form");
-    var email = document.querySelector('input[type="email"]');
-    var password = document.querySelector('input[type="password"]');
+    <script>
+        function login()
+        {
 
-    // Login form validation
-    form.addEventListener("submit", function(event) {
+            let User = document.getElementById("user").value;
+            let Password = document.getElementById("password").value;
 
-        event.preventDefault();
-
-        // Get input values
-        var emailValue = email.value.trim();
-        var passwordValue = password.value.trim();
-
-        // Check empty email
-        if (emailValue === "") {
-            alert("Please enter your email!");
-            email.focus();
-            return;
+            if (User == "adeeba" && Password == "2509") {
+                alert("Welcome to DriveX");
+                window.location.href = "index.html";
+            }
+            else {
+                alert("Login failed");
+            }
         }
-
-        // Check email format
-        if (!email.checkValidity()) {
-            alert("Please enter a valid email address!");
-            email.focus();
-            return;
-        }
-
-        // Check empty password
-        if (passwordValue === "") {
-            alert("Please enter your password!");
-            password.focus();
-            return;
-        }
-
-        // Check password length
-        if (passwordValue.length < 6) {
-            alert("Password must contain at least 6 characters!");
-            password.focus();
-            return;
-        }
-
-        // If all validations are successful
-        alert("Login form submitted successfully!");
-
-    });
-
-
-    // Forgot password functionality
-    document.getElementById("forgetpsw").addEventListener("click", function() {
-
-        var userEmail = prompt("Enter your email address:");
-
-        if (userEmail === null || userEmail.trim() === "") {
-            alert("Please enter your email address!");
-        }
-        else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(userEmail.trim())) {
-            alert("Please enter a valid email address!");
-        }
-        else {
-            alert("Password recovery request received!");
-        }
-
-    });
-</script>
-</body>
-</html>
-
+    </script>
 </body>
 </html>
