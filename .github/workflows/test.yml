@@ -1,0 +1,18 @@
+name: Test Kali Runner
+on: [push, workflow_dispatch]
+jobs:
+  test-on-kali:
+    runs-on: self-hosted
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Hello from Kali
+        run: echo "Hello! Ye job mere Kali Linux pe chal rahi hai"
+
+      - name: Check system
+        run: |
+          whoami
+          pwd
+          uname -a
+          ls -la
