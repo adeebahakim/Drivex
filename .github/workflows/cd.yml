@@ -51,7 +51,7 @@ jobs:
   deploy-kali:
     name: Deploy to VMware Kali (self-hosted runner)
     needs: push-image
-    runs-on: [ self-hosted, linux, kali ]
+    runs-on: [ self-hosted, linux, X64 ]
     steps:
       - name: Log in to GHCR
         run: echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
